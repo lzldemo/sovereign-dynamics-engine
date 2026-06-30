@@ -4,6 +4,7 @@
 
 ## 理论来源
 [Sovereign Dynamics: The Topology of State Power](https://sovereigndynamics.substack.com/p/sovereignty-dynamics-a-framework)
+
 [Endogenous Logic: The Evolutionary Dynamics of Star, Mesh, and Ring](https://sovereigndynamics.substack.com/p/endogenous-logic-the-evolutionary)
 
 ## 版本
