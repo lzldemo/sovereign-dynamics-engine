@@ -1,0 +1,10 @@
+langchain
+langchain-openai
+python-dotenv
+pydantic
+pyyaml
+json-repair
+instructor
+openai>=1.0.0
+pydantic-settings
+streamlit>=1.28.0
